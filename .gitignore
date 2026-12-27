@@ -1,0 +1,21 @@
+# Wi-Fi sifresi ve Blynk token'i burada - ASLA yukleme
+config.h
+secrets.h
+
+# tools/get_tinycast.py tarafindan uretilir
+SmartGreenhouse/tinycast_weights.h
+*.safetensors
+
+# Arduino Library Manager'dan kurulur
+libraries/
+1_install_libraries.bat
+
+build/
+__pycache__/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Yalnizca bu bilgisayar icin
+github_yukle.bat
